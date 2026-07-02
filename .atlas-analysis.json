@@ -1,0 +1,94 @@
+{
+  "projectType": "saas",
+  "projectName": "Fidel",
+  "projectDescription": "Fidel is a cloud-based business management ERP platform for Argentine SMBs, offering invoicing, inventory, sales, purchasing, accounting, a mobile sales-rep app, and e-commerce integrations.",
+  "theme": "almond",
+  "primaryColor": "#f0ae3b",
+  "lightColor": null,
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Getting Started",
+            "pages": [
+              "introduction",
+              "quickstart",
+              "planes"
+            ]
+          },
+          {
+            "group": "Core Features",
+            "pages": [
+              "features/ventas-y-clientes",
+              "features/compras-y-proveedores",
+              "features/productos-y-stock",
+              "features/finanzas-y-contabilidad",
+              "features/estadisticas-y-reportes"
+            ]
+          },
+          {
+            "group": "Mobile App",
+            "pages": [
+              "mobile/overview",
+              "mobile/pedidos",
+              "mobile/cobranzas"
+            ]
+          },
+          {
+            "group": "Integrations",
+            "pages": [
+              "integrations/ecommerce",
+              "integrations/tienda-nube",
+              "integrations/woocommerce"
+            ]
+          },
+          {
+            "group": "Industry Solutions",
+            "pages": [
+              "solutions/distribuidoras",
+              "solutions/ferreterias",
+              "solutions/casas-de-repuestos",
+              "solutions/casas-de-decoracion"
+            ]
+          },
+          {
+            "group": "Support",
+            "pages": [
+              "faq",
+              "changelog",
+              "contacto"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Cloud-based ERP accessible from any device without installation",
+    "Electronic invoicing (AFIP/ARCA compliant) for Facturas A, B, C and Remitos",
+    "Full inventory management with multi-warehouse support, variants, and stock alerts",
+    "Purchases and supplier management with automatic stock/price updates on receipt",
+    "Financial management: cash registers, bank accounts, checks, and accounting reports",
+    "Mobile app for field sales reps: offline orders, real-time sync, and collections",
+    "Customer portal for viewing invoices and account statements via shareable link",
+    "E-commerce integrations with Tienda Nube and WooCommerce",
+    "Analytics dashboard with sales, purchases, and product performance reports",
+    "Automated biweekly updates driven by customer feedback",
+    "Multi-CUIT billing support across plans",
+    "Seller commission and sales-zone management",
+    "Referral program (Red de Vendedores) with payout bonuses"
+  ],
+  "publicApiSurface": [
+    "POST /api/hubspot — create HubSpot CRM contact from contact form",
+    "GET /api/instagram-proxy — proxy Instagram embed metadata",
+    "GET /api/instagram-video — proxy Instagram video stream",
+    "Pages: / (home), /planes, /contacto, /changelog",
+    "Pages: /distribuidoras, /ferreterias, /casas-de-repuestos, /casas-de-decoracion",
+    "App: https://play.google.com/store/apps/details?id=ar.com.fidel",
+    "App: https://apps.apple.com/ar/app/fidel-gesti%C3%B3n/id1670120525",
+    "createHubSpotContact(properties: ContactProperties) — server action"
+  ]
+}

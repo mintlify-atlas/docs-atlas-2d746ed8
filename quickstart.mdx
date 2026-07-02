@@ -1,47 +1,122 @@
 ---
-title: "Quickstart"
-description: "Begin with a guide on the fastest path to a successful outcome"
+title: "Primeros pasos con Fidel: configurá tu cuenta"
+sidebarTitle: "Quickstart"
+description: "Aprendé a configurar tu empresa en Fidel, cargar productos, emitir tu primera factura electrónica y conectar la app móvil para tu equipo de ventas."
 ---
 
-Describe how someone begins using your product. What is the first thing they need to do? Are there any prerequisites?
-
-A quickstart should take someone from zero to using your product. They'll get a quick win and a sense of what they can accomplish.
-
-## Prerequisites
-
-Before you begin, you must have:
-
-- Requirement one (for example, Node.js 18+, a free account, an API key)
-- Requirement two (for example, a compatible device, a compatible browser, a compatible operating system)
-
-## Get started
+Esta guía te lleva desde cero hasta tu primera factura electrónica emitida en Fidel. Al terminar vas a tener tu empresa configurada con datos fiscales correctos, tu catálogo de productos cargado, y el flujo de ventas operativo. Todo funciona desde el navegador — no necesitás instalar ningún software ni tener conocimientos técnicos previos.
 
 <Steps>
-  <Step title="Install">
-    Describe how to install your product or sign up.
 
-    ```bash
-    npm install your-package
-    ```
-  </Step>
-  <Step title="Configure">
-    Describe any setup or configuration needed before first use.
+  <Step title="Solicitá una demo">
+    Antes de crear tu cuenta definitiva, te recomendamos explorar el sistema con una **cuenta de prueba gratuita**. No requiere tarjeta de crédito ni compromiso.
 
-    ```bash
-    your-cli init
-    ```
-  </Step>
-  <Step title="Run it">
-    Show the first thing a user does to see it working.
+    Podés solicitarla de dos formas:
 
-    ```bash
-    your-cli start
-    ```
+    - **Por WhatsApp:** escribinos directamente al [+54 3564 222935](https://api.whatsapp.com/send?phone=543564222935) y te enviamos el acceso en minutos.
+    - **Por formulario:** completá el formulario de contacto en la web y un asesor se comunica con vos.
+
+    Una vez que tengas tu acceso, abrí Fidel desde cualquier navegador moderno (Chrome, Firefox, Edge, Safari). No hace falta instalar nada — solo necesitás conexión a internet.
   </Step>
+
+  <Step title="Configurá tu empresa">
+    Al ingresar por primera vez, el sistema te guía por la configuración inicial de tu empresa. Completá los siguientes datos:
+
+    - **CUIT:** ingresá el CUIT de tu empresa o el tuyo propio si sos monotributista. Fidel consulta automáticamente **ARCA (ex-AFIP)** y pre-completa la razón social, domicilio fiscal y condición impositiva sin que tengas que escribirlos a mano.
+    - **Condición fiscal:** seleccioná tu situación ante el IVA (monotributista, responsable inscripto, etc.).
+    - **Logo de la empresa:** subí tu logo en formato PNG o JPG. Aparecerá en todas las facturas, presupuestos y remitos que emitas.
+
+    <Tip>
+      Si tenés más de un CUIT (por ejemplo, si manejás más de una razón social), podés configurarlos en los planes Intermedio y Avanzado. Consultá la sección [Planes](/planes) para más detalles.
+    </Tip>
+  </Step>
+
+  <Step title="Cargá tus productos">
+    Con la empresa configurada, el siguiente paso es armar tu catálogo de productos o servicios. Fidel ofrece dos caminos:
+
+    **Importación masiva por Excel**
+
+    Si ya tenés una lista de productos en una planilla, podés importarlos todos de una sola vez usando un archivo Excel con el formato que te provee Fidel. Esto es ideal para catálogos con decenas o cientos de artículos.
+
+    ```text
+    Formato requerido: .xlsx
+    Columnas: Código, Nombre, Precio, Stock, Stock mínimo, Stock máximo
+    ```
+
+    **Carga manual uno por uno**
+
+    Desde el módulo **Productos y Stock → Nuevo producto** podés agregar artículos individualmente. En cada producto podés definir:
+
+    - Variantes (talle, color, modelo)
+    - Precio de costo y precio de venta
+    - Stock inicial por depósito
+    - **Stock mínimo y máximo** para recibir alertas automáticas de reposición cuando el inventario baje del umbral configurado
+
+    <Note>
+      El límite de productos varía según el plan: los planes Básico, Inicial e Intermedio admiten hasta 20.000 productos; el plan Avanzado amplía ese límite a 50.000.
+    </Note>
+  </Step>
+
+  <Step title="Emití tu primera factura">
+    Con al menos un producto cargado, ya podés emitir tu primera factura electrónica. Seguí estos pasos:
+
+    1. Ir a **Ventas → Nueva Venta**
+    2. En el campo de cliente, ingresá el **CUIT o DNI** del comprador. Fidel consulta ARCA automáticamente y completa la razón social y datos fiscales del cliente.
+    3. Seleccioná los productos de tu catálogo. El sistema calcula subtotales, descuentos e IVA en tiempo real.
+    4. Elegí el tipo de comprobante (Factura A, B, C, Presupuesto, Remito, etc.) según la condición fiscal del cliente y la tuya.
+    5. Hacé clic en **Emitir**. Fidel envía la factura a **ARCA** y te devuelve el CAE (Código de Autorización Electrónico) en segundos.
+
+    La factura queda registrada automáticamente en la cuenta corriente del cliente y en los reportes contables del período.
+
+    <Warning>
+      Para emitir facturas electrónicas necesitás tener configurado el certificado digital de ARCA en la sección de configuración fiscal. Si no lo hiciste todavía, el asistente de configuración te guía paso a paso.
+    </Warning>
+  </Step>
+
+  <Step title="Descargá la app móvil">
+    Si tenés vendedores en la calle o necesitás consultar el sistema desde tu celular, descargá la **app de Fidel Gestión**:
+
+    - **Android:** [Google Play Store](https://play.google.com/store/apps/details?id=ar.com.fidel)
+    - **iOS:** [Apple App Store](https://apps.apple.com/ar/app/fidel-gesti%C3%B3n/id1670120525)
+
+    La app permite a tus vendedores tomar pedidos, registrar pagos, consultar stock y revisar el estado de cuenta de cada cliente en tiempo real. También **funciona offline** en zonas con señal limitada, sincronizando los datos en cuanto recupera conexión.
+
+    <Note>
+      El acceso a la app móvil y la cantidad de vendedores habilitados depende del plan contratado. Está disponible desde el plan Inicial en adelante.
+    </Note>
+  </Step>
+
 </Steps>
 
-<Tip>
-  Give people a way to get help. This could be a link to a support page, a chat with a customer support agent, or a forum for your product.
+## ¿Qué exploramos a continuación?
 
-  Example: Need help? Reach out to us at [support@yourcompany.com](mailto:support@yourcompany.com).
-</Tip>
+<CardGroup cols={2}>
+  <Card
+    title="Planes y Precios"
+    icon="credit-card"
+    href="/planes"
+  >
+    Compará los 4 planes disponibles y encontrá el que mejor se adapta al tamaño y las necesidades de tu empresa.
+  </Card>
+  <Card
+    title="App para Vendedores"
+    icon="mobile"
+    href="/mobile/overview"
+  >
+    Aprendé a configurar zonas de venta, hojas de ruta y comisiones para tu equipo de vendedores en campo.
+  </Card>
+  <Card
+    title="Integraciones E-Commerce"
+    icon="store"
+    href="/integrations/ecommerce"
+  >
+    Conectá tu tienda de Tienda Nube o WooCommerce y sincronizá stock, precios y pedidos automáticamente.
+  </Card>
+  <Card
+    title="Soporte"
+    icon="headset"
+    href="/contacto"
+  >
+    ¿Tenés dudas? El equipo de Fidel está disponible por WhatsApp, email y llamada para ayudarte en cualquier momento.
+  </Card>
+</CardGroup>

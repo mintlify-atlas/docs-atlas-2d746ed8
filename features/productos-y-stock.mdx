@@ -1,0 +1,76 @@
+---
+title: "Productos y Stock — Control de Inventario en Tiempo Real"
+sidebarTitle: "Inventory"
+description: "Gestioná productos con variantes, listas de precios y múltiples depósitos. Recibí alertas de reposición y actualizá precios desde Excel en Fidel."
+---
+
+El módulo de **Productos y Stock** es la base operativa sobre la que se apoyan las ventas, las compras y la logística de tu negocio. Permite gestionar catálogos complejos con variantes y productos compuestos, controlar inventario en múltiples depósitos, definir listas de precios diferenciadas y recibir alertas automáticas cuando el stock alcanza niveles críticos. Pensado para comercios, distribuidoras y empresas manufactureras que necesitan visibilidad total sobre su mercadería en todo momento.
+
+## Capacidades principales
+
+<CardGroup cols={3}>
+  <Card title="Variantes y Productos Compuestos" icon="layer-group">
+    Creá productos con variantes (talle, color, medida), kits y productos compuestos. Cada combinación tiene su propio stock y precio.
+  </Card>
+  <Card title="Listas de Precios" icon="list-ol">
+    Definí múltiples listas de precios por cliente, canal de venta o condición comercial. Aplicálas automáticamente al facturar.
+  </Card>
+  <Card title="Inventario en Tiempo Real" icon="gauge-high">
+    El stock se actualiza al instante con cada venta, compra, ajuste o transferencia. Siempre tenés información precisa sin necesidad de recuentos manuales.
+  </Card>
+  <Card title="Múltiples Depósitos" icon="warehouse">
+    Gestioná el stock por depósito o sucursal. Realizá transferencias entre depósitos y mantené la trazabilidad de cada movimiento.
+  </Card>
+  <Card title="Alertas de Reposición" icon="bell">
+    Configurá stock mínimo y máximo por producto. Fidel te notifica cuando un artículo cae por debajo del umbral establecido para que puedas reponer a tiempo.
+  </Card>
+  <Card title="Actualización Masiva de Precios" icon="arrows-rotate">
+    Actualizá precios aplicando un porcentaje global o importando un archivo Excel con los nuevos valores. Ideal para ajustes por inflación o cambios de lista.
+  </Card>
+</CardGroup>
+
+## Flujo de trabajo: configuración y mantenimiento del catálogo
+
+<Steps>
+  <Step title="Creá el producto">
+    Ingresá el nombre, código, descripción y categoría. Si el producto tiene variantes (por ejemplo, una remera en distintos talles y colores), configurá los atributos y Fidel genera automáticamente todas las combinaciones posibles.
+  </Step>
+  <Step title="Definí precios y listas">
+    Asignale un precio de costo y uno o varios precios de venta. Podés crear listas diferenciadas (precio mayorista, minorista, especial) que se aplican automáticamente según el cliente al momento de facturar.
+  </Step>
+  <Step title="Configurá los umbrales de stock">
+    Para cada producto, establecé el stock mínimo y el stock máximo según tu política de inventario. Cuando el stock real caiga por debajo del mínimo, recibirás una alerta para generar una orden de reposición.
+  </Step>
+  <Step title="Gestioná los movimientos">
+    Cada vez que facturás una venta o cargás una compra, el stock se actualiza solo. Para correcciones manuales, usá la función de ajuste de stock. Para mover mercadería entre sucursales, generá una transferencia entre depósitos.
+  </Step>
+  <Step title="Actualizá precios en bloque">
+    Cuando necesites actualizar precios, aplicá un porcentaje de incremento a una categoría completa o importá el listado actualizado desde un archivo Excel. Los cambios se reflejan de inmediato en todos los comprobantes nuevos.
+  </Step>
+</Steps>
+
+<Note>
+  **Importación de precios por Excel:** El archivo de importación debe seguir el formato de plantilla de Fidel. Podés descargarlo desde la sección de Productos dentro del sistema. Esta función es especialmente útil para listas de proveedores que ya vienen en formato de hoja de cálculo.
+</Note>
+
+<Tip>
+  **Transferencias entre depósitos:** Cuando necesites mover stock de un depósito a otro, usá la función de transferencia en lugar de registrar una salida y una entrada manual. De esta forma, el movimiento queda trazado con origen y destino, y podés auditarlo en cualquier momento desde el historial de movimientos.
+</Tip>
+
+<Info>
+  El límite de productos varía según el plan contratado: hasta 20.000 productos en los planes Básico, Inicial e Intermedio, y hasta 50.000 en el plan Avanzado.
+</Info>
+
+## Explorá módulos relacionados
+
+<CardGroup cols={3}>
+  <Card title="Ventas y Clientes" icon="file-invoice-dollar" href="/features/ventas-y-clientes">
+    Usá tu catálogo de productos al facturar y aplicá listas de precios por cliente automáticamente.
+  </Card>
+  <Card title="Compras y Proveedores" icon="cart-shopping" href="/features/compras-y-proveedores">
+    Las facturas de compra actualizan el stock y los precios de costo de forma automática.
+  </Card>
+  <Card title="Integraciones E-Commerce" icon="store" href="/integrations/ecommerce">
+    Sincronizá stock, precios e imágenes con tu tienda online de forma automática y bidireccional.
+  </Card>
+</CardGroup>

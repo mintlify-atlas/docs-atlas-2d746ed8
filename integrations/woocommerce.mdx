@@ -1,0 +1,53 @@
+---
+title: "Integración de Fidel con WooCommerce"
+sidebarTitle: "WooCommerce"
+description: "Conectá Fidel con tu tienda WooCommerce en WordPress para sincronizar stock, precios y pedidos automáticamente desde el plan Inicial."
+---
+
+Si tu tienda online está construida sobre **WordPress con WooCommerce**, Fidel te permite integrar ambos sistemas mediante las API keys de WooCommerce. Una vez conectados, podés gestionar precios, stock, pedidos y clientes desde Fidel sin tener que operar en dos plataformas por separado. Esto es especialmente útil para negocios que ya tienen presencia en WordPress y quieren sumar la potencia de un ERP sin reemplazar su infraestructura actual.
+
+## Cómo conectar Fidel con WooCommerce
+
+<Steps>
+  <Step title="Accedé a la sección de integraciones en tu cuenta de Fidel">
+    Ingresá a Fidel y navegá al módulo de **Integraciones** desde el menú de configuración. Allí verás listadas todas las plataformas disponibles, incluyendo WooCommerce.
+  </Step>
+  <Step title="Seleccioná WooCommerce e ingresá la URL de tu sitio WordPress">
+    Elegí la opción WooCommerce e ingresá la dirección de tu sitio (por ejemplo, `https://mitienda.com.ar`). Fidel necesita esta URL para establecer la conexión con tu instalación de WooCommerce.
+  </Step>
+  <Step title="Autorizá la conexión con las API keys de WooCommerce">
+    Generá las claves de API desde el panel de WooCommerce en WordPress (**WooCommerce → Ajustes → Avanzado → API REST**) y pegá la **Consumer Key** y el **Consumer Secret** en Fidel. Estas credenciales le permiten a Fidel leer y escribir datos en tu tienda de forma segura.
+  </Step>
+  <Step title="Configurá la sincronización de productos y categorías">
+    Definí qué productos de tu catálogo de Fidel querés sincronizar con WooCommerce y configurá las opciones de sincronización: stock, precios, imágenes y descripciones. Podés limitar la sincronización a categorías específicas si lo necesitás.
+  </Step>
+  <Step title="Los pedidos de WooCommerce se importan automáticamente a Fidel">
+    Con la integración activa, cada pedido nuevo que se genere en tu tienda WooCommerce ingresa automáticamente a Fidel con todos los datos del cliente y los productos. Desde allí podés facturarlo, prepararlo y registrar el envío sin salir del sistema.
+  </Step>
+</Steps>
+
+## Qué se sincroniza con WooCommerce
+
+La integración cubre todos los datos operativos clave entre tu tienda y Fidel:
+
+- **Stock** — el inventario se actualiza en WooCommerce después de cada venta, ajuste o movimiento registrado en Fidel, evitando sobreventa.
+- **Precios** — los cambios de precio realizados en Fidel (individuales o masivos) se propagan automáticamente a tu tienda WooCommerce.
+- **Catálogo de productos** — nombres, descripciones e imágenes se sincronizan desde Fidel hacia WooCommerce para mantener la coherencia del catálogo.
+- **Pedidos** — los pedidos online ingresan a Fidel con el detalle completo: cliente, productos, cantidades y dirección de envío.
+- **Nuevos clientes** — los compradores que se registran en tu tienda WooCommerce se crean automáticamente como clientes en Fidel.
+- **Etiquetas de envío** — podés imprimir las etiquetas de despacho directamente desde Fidel con todos los datos del destinatario.
+
+<Note>
+  El límite de productos sincronizados con WooCommerce es el mismo que para Tienda Nube y depende de tu plan: **hasta 300** en el plan Inicial, **hasta 1,000** en el plan Intermedio y **hasta 2,000** en el plan Avanzado. Revisá los [planes disponibles](/planes) para elegir el que mejor se adapta al tamaño de tu catálogo.
+</Note>
+
+<Tip>
+  WooCommerce tiene su propio sistema de cupones y descuentos que podés usar para campañas de marketing en tu tienda. Combinalo con las listas de precios de Fidel para ofrecer precios diferenciados por tipo de cliente o canal de venta, maximizando la flexibilidad comercial de tu negocio.
+</Tip>
+
+## Recursos relacionados
+
+- [Visión general de integraciones e-commerce](/integrations/ecommerce)
+- [Integración con Tienda Nube](/integrations/tienda-nube)
+- [Gestión de Productos y Stock](/features/productos-y-stock)
+- [Comparativa de planes](/planes)
